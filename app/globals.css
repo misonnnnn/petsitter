@@ -1,0 +1,166 @@
+@import "bootstrap";
+
+
+body {
+  font-family: 'Open Sans', sans-serif;
+}
+
+.first_panel{
+  color:#ffffff;
+  padding:32px;
+}
+
+.second_panel {
+  color: #535973;
+  padding:32px;
+  font-size: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .second_panel, .first_panel{
+    padding:64px !important;
+  }
+
+  .form_submit_btn{
+    width: 500px !important;
+  }
+}
+
+
+@media screen and (min-width: 992px) {
+  .form_submit_btn{
+    width: 100% !important;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .form_submit_btn{
+    width: 500px !important;
+  }
+}
+
+
+
+
+
+
+.text-header{
+  font-size: 32px;
+}
+
+
+/* form inquiry */
+.form_switch{
+  background-color: #fff;
+  padding:3px;
+}
+
+.form_switch_identifier{
+  background-color: #EBD0CE;
+  width: 50% !important;
+  height: 100%;;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  transition: .3s !important;
+}
+
+.form_switch_toggle{
+  z-index: 9;
+
+}
+
+.form_switch_identifier_time{
+  width: 33.33% !important;
+  margin-left:0px;
+}
+
+.form_switch_identifier_left{
+  left: 0 !important;
+}
+
+.form_switch_identifier_middle{
+  margin-left: 50%;
+  transform: translateX(-50%);
+}
+
+.form_switch_identifier_right{
+  margin-left: 50%;
+}
+
+.form_switch_identifier_time_left{
+  left: 0 !important;
+}
+
+.form_switch_identifier_time_middle{
+  margin-left: 50%;
+  transform: translateX(-50%);
+}
+
+.form_switch_identifier_time_right{
+  margin-left: 66.66%;
+}
+
+
+.cursor-pointer{
+  cursor: pointer;
+}
+
+.form_submit_btn{
+  background-color: #535973;
+  color:#ffffff;
+  border:none;
+  padding:8px 16px;
+  width: 100%;
+}
+
+.form_submit_btn:hover{
+  background-color: #3e4355;
+}
+
+.fs_small{
+  font-size: 14px;
+}
+
+/* modal */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  color: #3e4355;
+  animation: fadeInBackdrop 0.3s ease-in-out;
+}
+
+.modal-content {
+  max-width: 400px;
+  background: white;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  transform: scale(0.95);
+  animation: fadeInModal 0.3s ease-in-out forwards;
+}
+
+@keyframes fadeInBackdrop {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInModal {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.modalSuccessBtn{
+  background-color: #EBD0CE;
+  color:#3e4355;
+}
+
+.modalSuccessBtn:hover, .modalSuccessBtn:after{
+  background-color: #d1b9b7;
+  color:#191a20;
+}
